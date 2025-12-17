@@ -1,0 +1,137 @@
+2025-12-17 12:08:21,862 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:08:23,200 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:22:15,171 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:22:16,606 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:31:01,126 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:31:02,376 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:32:22,707 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:33:35,119 [INFO] UserManagementModule: Login successful: username=yoni
+2025-12-17 12:33:35,120 [INFO] backend: API login successful: username=yoni
+2025-12-17 12:42:39,386 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:42:43,556 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:43:08,130 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:43:31,690 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:44:33,342 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:44:57,957 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:45:00,463 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:46:24,649 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:46:32,332 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:47:27,219 [INFO] UserManagementModule: Login successful: username=yoni
+2025-12-17 12:47:27,219 [INFO] backend: API login successful: username=yoni
+2025-12-17 12:50:01,342 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:50:43,297 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:50:50,900 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:51:58,959 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:52:09,930 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:52:28,651 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:54:22,100 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:54:25,902 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:54:59,768 [INFO] UserManagementModule: Login successful: username=yoni
+2025-12-17 12:54:59,768 [INFO] backend: API login successful: username=yoni
+2025-12-17 12:59:03,419 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:59:05,589 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:59:35,770 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:59:37,114 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 12:59:59,262 [INFO] UserManagementModule: Login successful: username=yoni
+2025-12-17 12:59:59,263 [INFO] backend: API login successful: username=yoni
+2025-12-17 13:03:25,376 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:03:26,443 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:03:34,704 [INFO] UserManagementModule: Login successful: username=yoni
+2025-12-17 13:03:34,704 [INFO] backend: API login successful: username=yoni
+2025-12-17 13:04:05,517 [INFO] UserManagementModule: Login successful: username=yoni
+2025-12-17 13:04:05,517 [INFO] backend: API login successful: username=yoni
+2025-12-17 13:21:18,640 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:21:19,721 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:21:28,734 [INFO] UserManagementModule: Login successful: username=yoni
+2025-12-17 13:21:28,735 [INFO] backend: API login successful: username=yoni
+2025-12-17 13:21:29,996 [INFO] MonitoringSystem: 29 domains scanned for yoni
+2025-12-17 13:28:23,759 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:28:25,012 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:28:42,245 [INFO] UserManagementModule: Login successful: username=yoni
+2025-12-17 13:28:42,246 [INFO] backend: API login successful: username=yoni
+2025-12-17 13:28:43,581 [INFO] MonitoringSystem: 29 domains scanned for yoni
+2025-12-17 13:34:10,387 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:34:16,941 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:34:23,900 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:34:25,269 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:34:32,154 [INFO] MonitoringSystem: 73 domains scanned for yoni
+2025-12-17 13:35:40,317 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 13:37:08,838 [INFO] UserManagementModule: Proccessing new user's details.
+2025-12-17 13:37:08,839 [INFO] UserManagementModule: Checking the validity of the username.
+2025-12-17 13:37:08,839 [INFO] UserManagementModule: Checking the validity of the password.
+2025-12-17 13:37:08,840 [INFO] UserManagementModule: Writing user's details to users.json.
+2025-12-17 13:37:08,850 [INFO] UserManagementModule: yoni2 registered successfully.
+2025-12-17 13:37:11,071 [INFO] MonitoringSystem: No domains found for user yoni2
+2025-12-17 13:37:25,637 [INFO] MonitoringSystem: 62 domains scanned for yoni2
+2025-12-17 14:57:54,612 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 14:57:56,942 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 14:58:02,005 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 14:59:53,083 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:12:17,992 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:13:02,383 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:13:08,537 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:13:17,992 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:13:22,234 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:13:26,383 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:13:28,555 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:14:11,388 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:14:13,658 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:14:21,018 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:14:23,234 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:15:15,109 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:15:20,413 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:16:46,608 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:16:47,725 [INFO] UserManagementModule: Login successful: username=Selenium_Tester_12345
+2025-12-17 15:16:47,731 [INFO] backend: API login successful: username=Selenium_Tester_12345
+2025-12-17 15:17:23,294 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:17:26,368 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:17:35,814 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:17:36,018 [INFO] UserManagementModule: Login successful: username=Selenium_Tester_12345
+2025-12-17 15:17:36,018 [INFO] backend: API login successful: username=Selenium_Tester_12345
+2025-12-17 15:19:22,373 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:19:25,809 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:19:26,198 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:19:26,364 [INFO] UserManagementModule: Login successful: username=Selenium_Tester_12345
+2025-12-17 15:19:26,364 [INFO] backend: API login successful: username=Selenium_Tester_12345
+2025-12-17 15:23:23,446 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:23:31,895 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:23:38,066 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:23:51,203 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:24:15,641 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:24:15,758 [INFO] UserManagementModule: Login successful: username=Selenium_Tester_12345
+2025-12-17 15:24:15,758 [INFO] backend: API login successful: username=Selenium_Tester_12345
+2025-12-17 15:26:20,395 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:26:24,847 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:26:44,102 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:27:00,053 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:27:01,946 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:27:02,054 [INFO] UserManagementModule: Login successful: username=Selenium_Tester_12345
+2025-12-17 15:27:02,054 [INFO] backend: API login successful: username=Selenium_Tester_12345
+2025-12-17 15:28:33,922 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:28:43,233 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:28:55,494 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:28:57,604 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:29:02,156 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:29:15,732 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:29:24,334 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:29:30,095 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:29:36,020 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:29:42,050 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:29:42,174 [INFO] UserManagementModule: Login successful: username=Selenium_Tester_12345
+2025-12-17 15:29:42,179 [INFO] backend: API login successful: username=Selenium_Tester_12345
+2025-12-17 15:30:43,755 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:30:49,915 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:30:57,227 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:31:12,822 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:31:35,497 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:31:43,869 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:31:53,926 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:31:54,057 [INFO] UserManagementModule: Login successful: username=Selenium_Tester_12345
+2025-12-17 15:31:54,057 [INFO] backend: API login successful: username=Selenium_Tester_12345
+2025-12-17 15:31:54,420 [INFO] MonitoringSystem: 15 domains scanned for Selenium_Tester_12345
+2025-12-17 15:31:54,444 [INFO] MonitoringSystem: 15 domains scanned for Selenium_Tester_12345
+2025-12-17 15:32:23,466 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:35:29,300 [INFO] UserManagementModule: Initializing UserManagement module.
+2025-12-17 15:35:29,533 [INFO] UserManagementModule: Login successful: username=Selenium_Tester_12345
+2025-12-17 15:35:29,534 [INFO] backend: API login successful: username=Selenium_Tester_12345
+2025-12-17 15:35:30,057 [INFO] MonitoringSystem: 21 domains scanned for Selenium_Tester_12345

@@ -1,0 +1,82 @@
+2025-12-17 13:02:42,499 [WARNING] UserManagementModule: Login failed: username=yoni
+2025-12-17 13:02:42,499 [WARNING] backend: API login failed: username=yoni
+2025-12-17 13:03:31,446 [WARNING] UserManagementModule: Login failed: username=yoni
+2025-12-17 13:03:31,449 [WARNING] backend: API login failed: username=yoni
+2025-12-17 13:21:29,563 [WARNING] MonitoringSystem: HTTPS failed for httpforever.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)
+2025-12-17 13:28:43,131 [WARNING] MonitoringSystem: HTTPS failed for httpforever.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)
+2025-12-17 13:34:31,698 [WARNING] MonitoringSystem: HTTPS failed for httpforever.com: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)
+2025-12-17 15:16:47,754 [WARNING] UserManagementModule: Login failed: username=yoni
+2025-12-17 15:16:47,755 [WARNING] backend: API login failed: username=yoni
+2025-12-17 15:17:36,021 [WARNING] UserManagementModule: Login failed: username=Selenium_Tester_12345
+2025-12-17 15:17:36,021 [WARNING] backend: API login failed: username=Selenium_Tester_12345
+2025-12-17 15:19:26,370 [WARNING] UserManagementModule: Login failed: username=Selenium_Tester_12345
+2025-12-17 15:19:26,370 [WARNING] backend: API login failed: username=Selenium_Tester_12345
+2025-12-17 15:24:15,763 [WARNING] UserManagementModule: Login failed: username=Selenium_Tester_12345
+2025-12-17 15:24:15,764 [WARNING] backend: API login failed: username=Selenium_Tester_12345
+2025-12-17 15:27:02,058 [WARNING] UserManagementModule: Login failed: username=Selenium_Tester_12345
+2025-12-17 15:27:02,058 [WARNING] backend: API login failed: username=Selenium_Tester_12345
+2025-12-17 15:29:42,181 [WARNING] UserManagementModule: Login failed: username=Selenium_Tester_12345
+2025-12-17 15:29:42,181 [WARNING] backend: API login failed: username=Selenium_Tester_12345
+2025-12-17 15:31:54,060 [WARNING] UserManagementModule: Login failed: username=Selenium_Tester_12345
+2025-12-17 15:31:54,060 [WARNING] backend: API login failed: username=Selenium_Tester_12345
+2025-12-17 15:31:54,363 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-3632713d.com
+2025-12-17 15:31:54,364 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-027a2f60.com
+2025-12-17 15:31:54,364 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-4bd939bb.com
+2025-12-17 15:31:54,364 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-ba9d6cf0.com
+2025-12-17 15:31:54,364 [WARNING] MonitoringSystem: DNS failed to resolve the domain: scan-dddad844.com
+2025-12-17 15:31:54,364 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-cad39bec.com
+2025-12-17 15:31:54,364 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-e4a245a4.com
+2025-12-17 15:31:54,364 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-3ddf78fa.com
+2025-12-17 15:31:54,364 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-d9119e5e.com
+2025-12-17 15:31:54,410 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-dcceeb83.com
+2025-12-17 15:31:54,410 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-b58acaf6.com
+2025-12-17 15:31:54,410 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-80b8bfc4.com
+2025-12-17 15:31:54,410 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-f40f7a5e.com
+2025-12-17 15:31:54,410 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-2b4c3189.com
+2025-12-17 15:31:54,413 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-b4117d94.com
+2025-12-17 15:31:54,430 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-3ddf78fa.com
+2025-12-17 15:31:54,430 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-4bd939bb.com
+2025-12-17 15:31:54,430 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-80b8bfc4.com
+2025-12-17 15:31:54,430 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-ba9d6cf0.com
+2025-12-17 15:31:54,430 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-dcceeb83.com
+2025-12-17 15:31:54,430 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-b4117d94.com
+2025-12-17 15:31:54,434 [WARNING] MonitoringSystem: DNS failed to resolve the domain: scan-dddad844.com
+2025-12-17 15:31:54,434 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-027a2f60.com
+2025-12-17 15:31:54,434 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-2b4c3189.com
+2025-12-17 15:31:54,434 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-b58acaf6.com
+2025-12-17 15:31:54,434 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-3632713d.com
+2025-12-17 15:31:54,434 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-cad39bec.com
+2025-12-17 15:31:54,436 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-d9119e5e.com
+2025-12-17 15:31:54,436 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-e4a245a4.com
+2025-12-17 15:31:54,436 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-f40f7a5e.com
+2025-12-17 15:35:29,541 [WARNING] UserManagementModule: Login failed: username=Selenium_Tester_12345
+2025-12-17 15:35:29,543 [WARNING] backend: API login failed: username=Selenium_Tester_12345
+2025-12-17 15:35:29,990 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-a880a115.com
+2025-12-17 15:35:29,990 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-4bd939bb.com
+2025-12-17 15:35:29,990 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-90256719.com
+2025-12-17 15:35:29,990 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-c7ed3039.com
+2025-12-17 15:35:29,991 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-027a2f60.com
+2025-12-17 15:35:29,991 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-ba9d6cf0.com
+2025-12-17 15:35:29,991 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-dcceeb83.com
+2025-12-17 15:35:29,991 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-024d929b.com
+2025-12-17 15:35:29,991 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-d9119e5e.com
+2025-12-17 15:35:29,991 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-2b4c3189.com
+2025-12-17 15:35:29,993 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-3ddf78fa.com
+2025-12-17 15:35:29,994 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-b4117d94.com
+2025-12-17 15:35:29,995 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-cad39bec.com
+2025-12-17 15:35:29,998 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-f40f7a5e.com
+2025-12-17 15:35:29,999 [WARNING] MonitoringSystem: DNS failed to resolve the domain: scan-dddad844.com
+2025-12-17 15:35:30,000 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-b58acaf6.com
+2025-12-17 15:35:30,000 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-e4a245a4.com
+2025-12-17 15:35:30,001 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-3632713d.com
+2025-12-17 15:35:30,020 [WARNING] MonitoringSystem: DNS failed to resolve the domain: scan-777f6dbd.com
+2025-12-17 15:35:30,022 [WARNING] MonitoringSystem: DNS failed to resolve the domain: test-83af1c27.com
+2025-12-17 15:35:30,049 [WARNING] MonitoringSystem: DNS failed to resolve the domain: bulk-80b8bfc4.com
+2025-12-17 15:40:05,401 [WARNING] UserManagementModule: Login failed: username=testuser
+2025-12-17 15:40:05,404 [WARNING] backend: API login failed: username=testuser
+2025-12-17 15:40:05,469 [WARNING] UserManagementModule: Login failed: username=bad
+2025-12-17 15:40:05,471 [WARNING] backend: API login failed: username=bad
+2025-12-17 15:42:18,652 [WARNING] UserManagementModule: Login failed: username=bad
+2025-12-17 15:42:18,652 [WARNING] backend: API login failed: username=bad
+2025-12-17 15:48:07,890 [WARNING] UserManagementModule: Login failed: username=bad
+2025-12-17 15:48:07,892 [WARNING] backend: API login failed: username=bad
